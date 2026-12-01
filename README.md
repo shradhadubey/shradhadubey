@@ -15,9 +15,9 @@ I build scalable data infrastructures and automated pipelines that turn complex 
 ---
 
 ### 💡 Dev Joke of the Day
-Why are modern programming languages so materialistic?
+How did you make your friend rage?
 
-*Because they are object-oriented.*
+*I implemented a greek question mark in his JavaScript code.*
 
 ---
 
