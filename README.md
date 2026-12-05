@@ -10,14 +10,14 @@ I build scalable data infrastructures and automated pipelines that turn complex 
 ---
 
 ### 🐍 Daily Python Tip
-💡 **Tip:** Leverage `pathlib.Path` instead of `os.path` for object-oriented, cross-platform file path handling.
+💡 **Tip:** Use list comprehension `[x for x in data if condition]` for clean, concise filtering.
 
 ---
 
 ### 💡 Dev Joke of the Day
-How do you generate a random string?
+How can you tell an extroverted programmer?
 
-*Put a Windows user in front of Vim and tell them to exit.*
+*He looks at YOUR shoes when he's talking.*
 
 ---
 
