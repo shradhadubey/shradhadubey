@@ -10,14 +10,14 @@ I build scalable data infrastructures and automated pipelines that turn complex 
 ---
 
 ### 🐍 Daily Python Tip
-💡 **Tip:** Use list comprehension `[x for x in data if condition]` for clean, concise filtering.
+💡 **Tip:** Use `zip()` to iterate over multiple iterables simultaneously without managing manual counters.
 
 ---
 
 ### 💡 Dev Joke of the Day
-Why did the Python data scientist get arrested at customs?
+Hey baby I wish your name was asynchronous...
 
-*She was caught trying to import pandas!*
+*... so you'd give me a callback.*
 
 ---
 
