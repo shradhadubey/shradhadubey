@@ -15,7 +15,9 @@ I build scalable data infrastructures and automated pipelines that turn complex 
 ---
 
 ### 💡 Dev Joke of the Day
-If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does.
+How did the programmer die in the shower?
+
+*He read the shampoo bottle instructions: Lather. Rinse. Repeat.*
 
 ---
 
