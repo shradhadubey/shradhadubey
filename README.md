@@ -10,13 +10,14 @@ I build scalable data infrastructures and automated pipelines that turn complex 
 ---
 
 ### 🐍 Daily Python Tip
-💡 **Tip:** Use `itertools.chain()` to combine multiple iterables into a single sequence without loading everything into memory.
+💡 **Tip:** Leverage `pathlib.Path` instead of `os.path` for object-oriented, cross-platform file path handling.
 
 ---
 
 ### 💡 Dev Joke of the Day
-Have a great weekend!
-I hope your code behaves the same on Monday as it did on Friday.
+What's the object-oriented way to become wealthy?
+
+*Inheritance.*
 
 ---
 
