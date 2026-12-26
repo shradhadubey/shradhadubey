@@ -10,14 +10,14 @@ I build scalable data infrastructures and automated pipelines that turn complex 
 ---
 
 ### 🐍 Daily Python Tip
-💡 **Tip:** Use list comprehension `[x for x in data if condition]` for clean, concise filtering.
+💡 **Tip:** Use `collections.defaultdict` to avoid key-checking logic when initializing dictionary values.
 
 ---
 
 ### 💡 Dev Joke of the Day
-Why are modern programming languages so materialistic?
+How did the programmer die in the shower?
 
-*Because they are object-oriented.*
+*He read the shampoo bottle instructions: Lather. Rinse. Repeat.*
 
 ---
 
