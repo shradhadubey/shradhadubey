@@ -15,7 +15,9 @@ I build scalable data infrastructures and automated pipelines that turn complex 
 ---
 
 ### 💡 Dev Joke of the Day
-UDP is better in the COVID era since it avoids unnecessary handshakes.
+How do you generate a random string?
+
+*Put a Windows user in front of Vim and tell them to exit.*
 
 ---
 
